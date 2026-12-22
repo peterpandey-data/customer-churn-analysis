@@ -19,4 +19,4 @@ A subscription business wanted to know why customers cancel, so it could act bef
 Python (pandas, Matplotlib) · SQL · Excel
 
 ## About
-Built by Riya Sharma, Data Analyst. Part of my portfolio.
+Built by Peter Pandey, Data Analyst. Part of my portfolio.
